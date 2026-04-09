@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+:root {
+  --dark: #1A1D1F;
+  --dark-grey: #1A1D1F;
+  --white: #FFFFFF
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  user-select: none;
+}
