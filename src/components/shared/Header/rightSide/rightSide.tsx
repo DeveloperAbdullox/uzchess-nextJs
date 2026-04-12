@@ -6,7 +6,7 @@ import {Button} from "@/src/components/shared/Header/rightSide/button";
 
 export const RightSide = () => {
     return (
-        <section className="flex gap-5 items-center ml-5">
+        <section className="flex gap-5 items-center ">
             <Actions/>
             <Divider/>
             <Button label="Kirish" icon="/log-in.svg" onClick={() => {}}/>

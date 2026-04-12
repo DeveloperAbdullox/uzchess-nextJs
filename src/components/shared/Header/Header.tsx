@@ -4,12 +4,11 @@ import {RightSide} from "@/src/components/shared/Header/rightSide/rightSide";
 
 export default function Header() {
     return (
-        <div className="px-5 w-full">
+        <div className="w-full px-4 sm:px-6 lg:px-8 mt-5">
         <header className="flex items-center justify-between
-            w-auto h-22
-            mx-5 mt-5
-            bg-(--dark) border border-(--stroke)
-            rounded-2xl px-5">
+                w-full h-22
+                bg-[--dark] border border-(--stroke)
+                rounded-2xl px-6 lg:px-10">
                 <LeftSide/>
                 <Navbar/>
                 <RightSide/>
