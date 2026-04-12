@@ -8,7 +8,7 @@ interface Props {
 
 export default function NewsItem ({news}: Props) {
     return (
-        <article className="flex w-81.5 h-62.75 rounded-lg br-(--dark) p-3">
+        <article className="flex w-81.5 h-62.75 rounded-lg bg-(--dark) p-3">
             <Image src={news.image} alt={news.title} width={302} height={213} priority={true} />
             <p>{news.title}</p>
             <h3 className="text-gray-400">{news.content}</h3>
