@@ -7,7 +7,8 @@
   --divider: #3D4549;
   --stroke: #1F272A;
   --blue: #1C92E0;
-  --pureBlack: #000000
+  --pureBlack: #000000;
+  --bg-dark: #15181A
 }
 
 * {
@@ -19,6 +20,6 @@
 body {
   min-height: 100vh;
   color: var(--white);
-  background-color: var(--dark);
+  background-color: var(--bg-dark);
   font-family: Poppins, Helvetica, sans-serif;
 }
