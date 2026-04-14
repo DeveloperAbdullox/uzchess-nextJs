@@ -7,7 +7,7 @@ export default function Header() {
         <div className="w-full px-4 sm:px-6 lg:px-8 mt-5">
         <header className="flex items-center justify-between
                 w-full h-22
-                bg-[--dark] border border-(--stroke)
+                bg-(--dark) border border-(--stroke)
                 rounded-2xl px-6 lg:px-10">
                 <LeftSide/>
                 <Navbar/>
